@@ -1,0 +1,42 @@
+package ru.kameshekf.servantmod.client.mixin.v121;
+
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+import net.minecraft.class_1297;
+import net.minecraft.class_1937;
+import net.minecraft.class_4184;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import ru.kameshekf.servantmod.v121.internal.CameraShakeState;
+
+/* JADX INFO: loaded from: servantmod(2).jar:ru/kameshekf/servantmod/client/mixin/v121/CameraMixin.class */
+@Mixin({class_4184.class})
+@Environment(EnvType.CLIENT)
+public abstract class CameraMixin {
+
+    @Shadow
+    private boolean field_18719;
+
+    @Shadow
+    protected abstract void method_19327(double d, double d2, double d3);
+
+    @Shadow
+    protected abstract void method_19325(float f, float f2);
+
+    @Inject(method = {"method_19321"}, at = {@At("RETURN")})
+    private void servantmod$overrideCamera(class_1937 class_1937Var, class_1297 class_1297Var, boolean z, boolean z2, float f, CallbackInfo callbackInfo) {
+        if (CameraShakeState.IIIIIIII().IIIIIIIl()) {
+            this.field_18719 = CameraShakeState.IIIIIIII().m87IIIIIIII();
+            double dM88IIIIIIII = CameraShakeState.IIIIIIII().m88IIIIIIII();
+            double dM89IIIIIIIl = CameraShakeState.IIIIIIII().m89IIIIIIIl();
+            double dIIIIIIlI = CameraShakeState.IIIIIIII().IIIIIIlI();
+            float fM90IIIIIIII = CameraShakeState.IIIIIIII().m90IIIIIIII();
+            float fM91IIIIIIIl = CameraShakeState.IIIIIIII().m91IIIIIIIl();
+            method_19327(dM88IIIIIIII, dM89IIIIIIIl, dIIIIIIlI);
+            method_19325(fM90IIIIIIII, fM91IIIIIIIl);
+        }
+    }
+}

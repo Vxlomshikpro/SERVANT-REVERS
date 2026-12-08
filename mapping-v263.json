@@ -1,0 +1,254 @@
+{
+  "IIIIlIlllllIlIlllIlIllll": {
+    "confidence": 0.833,
+    "guess": "PermissionChecker",
+    "score17_name": 0.833,
+    "score18_17": 1.0,
+    "via17": "IllIlIlllllIlIlIIIIIIIll"
+  },
+  "IIIlIIlllllllIlIlIllllll": {
+    "confidence": 1.0,
+    "guess": "CustomEffectManager",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIlIlllIlIlIlIIIlIllIIIl"
+  },
+  "IIIllIlllllllIIIlIlIIIIl": {
+    "confidence": 0.979,
+    "guess": "PackCrypto",
+    "score17_name": 0.979,
+    "score18_17": 1.0,
+    "via17": "IllllIllIIIIIIIIlIIlIlII"
+  },
+  "IIlIIIIIIIIlIlllllllIIlI": {
+    "confidence": 1.0,
+    "guess": "CutsceneState",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "llllIIlIllIllllIIlIllIll"
+  },
+  "IIlIlIIllIllIlIIIlIlIIlI": {
+    "confidence": 0.366,
+    "guess": "OverlayLayer",
+    "score17_name": 0.621,
+    "score18_17": 0.589,
+    "via17": "llllIIIlIlIlIIlllIllIlll"
+  },
+  "IIlIlllllllIIlllIllllIII": {
+    "confidence": 0.292,
+    "guess": "ResourcePackHandshakePayload",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "IlIlllllIlllllIlIIllIlIl"
+  },
+  "IIllIlIIlllllIIlIIlIllIl": {
+    "confidence": 1.0,
+    "guess": "BoolFlag",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lIIIIIIIIllIllIlIIlllIlI"
+  },
+  "IIllIlllIlIlIIIIIIIllllI": {
+    "confidence": 1.0,
+    "guess": "TextFormatter",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIllIllIIIIIIllIIIlIIII"
+  },
+  "IlIIIIlllIIlllIlIlIIlIIl": {
+    "confidence": 0.739,
+    "guess": "Vec3f",
+    "score17_name": 0.739,
+    "score18_17": 1.0,
+    "via17": "lllIlIIlIIIllIlIllIllIII"
+  },
+  "IlIIIlllIlllIllIlIIlIIIl": {
+    "confidence": 1.0,
+    "guess": "StyledText",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lllllllllIIIIlllIllIIIIl"
+  },
+  "IlIIlIIllllllIIIIlIlIlII": {
+    "confidence": 0.462,
+    "guess": "PackCrypto$EncryptResult",
+    "score17_name": 0.71,
+    "score18_17": 0.65,
+    "via17": "IlIllllIlIIllllIlllIllIl"
+  },
+  "IlIllllIIlllllIllIlIIlII": {
+    "confidence": 1.0,
+    "guess": "ConfigManager",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIllIIlllIIlllIlIllllllI"
+  },
+  "IllIlllIIIlIIlIIlIIIlIII": {
+    "confidence": 0.882,
+    "guess": "SignatureVerifier",
+    "score17_name": 0.882,
+    "score18_17": 1.0,
+    "via17": "IlIIIIlIllIIlIlllIIlIlII"
+  },
+  "IlllIIlIllIIlIlIlIlIIIIl": {
+    "confidence": 0.292,
+    "guess": "AtmosphereConfig",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "llllIlIIllllllllIllIlIll"
+  },
+  "IllllIIIlIllIIIIllIlIlIl": {
+    "confidence": 0.167,
+    "guess": "DistortionManager",
+    "score17_name": 0.167,
+    "score18_17": 1.0,
+    "via17": "IlllIllIIIIlIIIlIlIlIIIl"
+  },
+  "lIIIIllIlIIlIIIIIIIIIlll": {
+    "confidence": 1.0,
+    "guess": "OverlayFlashState",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lllllIIIlIllIIIllIlllIIl"
+  },
+  "lIIIlIIlIllllIIlIIIIIIIl": {
+    "confidence": 0.831,
+    "guess": "JniBridge",
+    "score17_name": 0.831,
+    "score18_17": 1.0,
+    "via17": "IIIlllIIlIlllIIIlIlIIIll"
+  },
+  "lIIlIIlIlIIIlllIIlIllIIl": {
+    "confidence": 0.292,
+    "guess": "ServantPayload",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "lIIIIllIllIIIllIIlIlllIl"
+  },
+  "lIIlIllIlIIIlIIlIllIllII": {
+    "confidence": 1.0,
+    "guess": "CutsceneState",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "llllIIlIllIllllIIlIllIll"
+  },
+  "lIlIIIIIlllllllIlIIIllIl": {
+    "confidence": 0.167,
+    "guess": "CustomImageManager",
+    "score17_name": 0.333,
+    "score18_17": 0.5,
+    "via17": "IIIIllllIlllIlllIlllllIl"
+  },
+  "lIlIIlIIIlIlIllIIIlIllIl": {
+    "confidence": 1.0,
+    "guess": "FilePathResolver",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIlIllIlIIIIlIllllllIIl"
+  },
+  "lIlIIllllIIlIIlllllIIIlI": {
+    "confidence": 0.977,
+    "guess": "EventActionType",
+    "score17_name": 0.977,
+    "score18_17": 1.0,
+    "via17": "lIIlIIlIIlIlllIlIlllIIII"
+  },
+  "lIlIllIIllIlllIlIlIIlIll": {
+    "confidence": 0.067,
+    "guess": "SignatureVerifier",
+    "score17_name": 0.067,
+    "score18_17": 1.0,
+    "via17": "lIIlIllIlIllllIIIIlIlIlI"
+  },
+  "lIllIIllIIlllIIIlllIIIII": {
+    "confidence": 0.8,
+    "guess": "CinematicState",
+    "score17_name": 0.8,
+    "score18_17": 1.0,
+    "via17": "lllllIllllIlIllIIlIllllI"
+  },
+  "lIlllIIIlIIIIllIIlIlllII": {
+    "confidence": 0.8,
+    "guess": "NetworkPacketHandler",
+    "score17_name": 0.8,
+    "score18_17": 1.0,
+    "via17": "lllIIIIIllllIIIIllIIIIIl"
+  },
+  "llIIlIIllllllIIIIIlIIllI": {
+    "confidence": 1.0,
+    "guess": "HWIDProvider",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lllIIIIlIIlIIlIIllIIlIlI"
+  },
+  "llIlIIIIIIlllIlIIlIIlIII": {
+    "confidence": 1.0,
+    "guess": null,
+    "score17_name": 0.034,
+    "score18_17": 1.0,
+    "via17": "IlIlIlIlllllllllllIlIIII"
+  },
+  "llIlIlIlIlllIIlIIllIlIlI": {
+    "confidence": 0.958,
+    "guess": "BounceTextHelper",
+    "score17_name": 0.958,
+    "score18_17": 1.0,
+    "via17": "IIIlIIIlIIllIlllllIIlllI"
+  },
+  "llIlIllIIIlllIIIIllIllIl": {
+    "confidence": 0.083,
+    "guess": "DistortionManager",
+    "score17_name": 0.083,
+    "score18_17": 1.0,
+    "via17": "lIlIIIIIIIllIIllllIIIIll"
+  },
+  "llIlIllIIllllllIIIIIlIIl": {
+    "confidence": 1.0,
+    "guess": "IdentifierHelper",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIlIlIIlIIIlIlIIIlIIllI"
+  },
+  "lllIIIlIIIlIlllllIIllllI": {
+    "confidence": 1.0,
+    "guess": "ManifestSignatureVerifier",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lIIllllIllIIIIlllIIIIIll"
+  },
+  "lllIlIIIIlllIlIlIIllllII": {
+    "confidence": 1.0,
+    "guess": "NativePackResources",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lIlIIIlIllIllIllIlllIlII"
+  },
+  "lllIlIIlIlIIlllIIIllIIIl": {
+    "confidence": 0.977,
+    "guess": "PlatformDetector",
+    "score17_name": 0.977,
+    "score18_17": 1.0,
+    "via17": "lIIIIlllllIIIllIIlIlIIlI"
+  },
+  "llllIlIIIIllIlIIIlIIlIII": {
+    "confidence": 0.889,
+    "guess": "ServantPackCommand",
+    "score17_name": 0.889,
+    "score18_17": 1.0,
+    "via17": "lIIllIIIIIIIIlIIlllIIIlI"
+  },
+  "llllIlIIlIlIIlIIlIIIIllI": {
+    "confidence": 0.766,
+    "guess": "PackCrypto$DecryptResult",
+    "score17_name": 0.766,
+    "score18_17": 1.0,
+    "via17": "IIllllIlIlIlllIIlIIIllll"
+  },
+  "llllIlIlIlllIlIIIIlllIlI": {
+    "confidence": 0.134,
+    "guess": "CustomImage",
+    "score17_name": 0.134,
+    "score18_17": 1.0,
+    "via17": "lIIlIllIlIIIIIIIllIllIII"
+  }
+}

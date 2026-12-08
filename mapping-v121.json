@@ -1,0 +1,212 @@
+{
+  "IIIIIllIllIIIlIIlIIIllIl": {
+    "confidence": 0.292,
+    "guess": "ModListRecord",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "llIIlIIIIIlllIlIIIIllIII"
+  },
+  "IIIIllIIllllllllIlIIIlIl": {
+    "confidence": 1.0,
+    "guess": "PackCrypto",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IllllIllIIIIIIIIlIlllllI"
+  },
+  "IIIIlllI": {
+    "confidence": 1.0,
+    "guess": "HWIDCollector",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIIlllI"
+  },
+  "IIIlIIll": {
+    "confidence": 1.0,
+    "guess": "PayloadBuilder",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIlIIll"
+  },
+  "IIIlIlll": {
+    "confidence": 0.818,
+    "guess": "SecurityReceiver",
+    "score17_name": 0.818,
+    "score18_17": 1.0,
+    "via17": "IIIlIlll"
+  },
+  "IIlIIlIIlIlIlIllllllIllI": {
+    "confidence": 0.739,
+    "guess": "DistortionRenderer",
+    "score17_name": 0.739,
+    "score18_17": 1.0,
+    "via17": "lllIlIlIIlIlllIIIIIIlllI"
+  },
+  "IIllIIllllllIlIllllIllII": {
+    "confidence": 0.47,
+    "guess": "PermissionData",
+    "score17_name": 0.716,
+    "score18_17": 0.657,
+    "via17": "IllIIlllIIIIIlllllllllIl"
+  },
+  "IIllIllIIIIlIlllIIIIIllI": {
+    "confidence": 1.0,
+    "guess": "ModInventoryRecorder",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIIllIIlIlllIIIlIIIIIll"
+  },
+  "IlIIIIIIIlIIIIlllIIIlIll": {
+    "confidence": 1.0,
+    "guess": "NetworkHandler",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IlIIlIlIlIllIlllIllIlIIl"
+  },
+  "IlIIIIlIIlllllllIllIIllI": {
+    "confidence": 1.0,
+    "guess": "JniBridge",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IIIllIlIIlIllIIIIlllIIlI"
+  },
+  "IlIIlIlIlIlllIllIIlIIIll": {
+    "confidence": 1.0,
+    "guess": null,
+    "score17_name": 0.034,
+    "score18_17": 1.0,
+    "via17": "IlIIIIllIIIlIlllllllllIl"
+  },
+  "IlIIllllllllIlllllIIIIll": {
+    "confidence": 0.766,
+    "guess": "PacketBuilder",
+    "score17_name": 0.766,
+    "score18_17": 1.0,
+    "via17": "IlIlllIlIIIIIIlIlllIIlII"
+  },
+  "IlIlIIlllllIIIlllllIIIIl": {
+    "confidence": 1.0,
+    "guess": null,
+    "score17_name": 0,
+    "score18_17": 1.0,
+    "via17": "IlIlllIlllllllllIIIllllI"
+  },
+  "IlIllIIIIlllIlIIlIIIIlII": {
+    "confidence": 0.126,
+    "guess": "DistortionEffectStateV121",
+    "score17_name": 0.126,
+    "score18_17": 1.0,
+    "via17": "llIIIIllIIlIllllIlllIlIl"
+  },
+  "IlIllIlIIIIIIlIllIIIIIIl": {
+    "confidence": 1.0,
+    "guess": "AtmosphereConfig",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "llllIlIlIIIIlllIlIIlIlIl"
+  },
+  "IllIllIlIlIllIlIIlIllIIl": {
+    "confidence": 0.083,
+    "guess": "PayloadBuilder",
+    "score17_name": 0.083,
+    "score18_17": 1.0,
+    "via17": "llllIlIlIIlllIIIllIlllll"
+  },
+  "IlllIlIllIIlIIIIlllIlIII": {
+    "confidence": 1.0,
+    "guess": "DistortionRenderPass",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lIlIIlIlllIIIIlIIIlIIIlI"
+  },
+  "lIIIIlIIIIIIlIIlIlIIlIII": {
+    "confidence": 0.875,
+    "guess": "PermissionChecker",
+    "score17_name": 0.875,
+    "score18_17": 1.0,
+    "via17": "IllIIlIllIlllIllIIlIlIlI"
+  },
+  "lIIIllIlllIIllIlIIIlIllI": {
+    "confidence": 1.0,
+    "guess": "DistortionPassData",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lIlIllIIIIllllllIIlIllll"
+  },
+  "lIIIlllllIlllIIIllIlIlll": {
+    "confidence": 0.362,
+    "guess": "ActionCodes",
+    "score17_name": 0.633,
+    "score18_17": 0.571,
+    "via17": "IlllllIIIllllIlIIIIllllI"
+  },
+  "lIIlIIIlllIllIlIIIlIIIII": {
+    "confidence": 0.292,
+    "guess": "HardwareRecord",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "lIlIIIlIllllllIIlIllIllI"
+  },
+  "lIIllIlIIlIIIlIlIIIlIIIl": {
+    "confidence": 1.0,
+    "guess": "DistortionManager",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IlIIlIlllllIlIIIIlIIIIll"
+  },
+  "lIlIIIIlIlIIlIIIIllIlllI": {
+    "confidence": 0.8,
+    "guess": "IdentifierHelper",
+    "score17_name": 0.8,
+    "score18_17": 1.0,
+    "via17": "IlllllIIlIlIlIllllIlIlll"
+  },
+  "lIlIIIIlllIIllllIIlIlIII": {
+    "confidence": 1.0,
+    "guess": "ConfigManager",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "IlllllIIIlIllIlIIllIIIII"
+  },
+  "lIlIllIIIIllllllIIIIllIl": {
+    "confidence": 0.167,
+    "guess": "DistortionManagerV121",
+    "score17_name": 0.167,
+    "score18_17": 1.0,
+    "via17": "IlllIlIIIIIIllIIIlIlIlll"
+  },
+  "llIIIIIlIlIIIIIlllllIllI": {
+    "confidence": 0.292,
+    "guess": "ModRecord",
+    "score17_name": 0.375,
+    "score18_17": 0.778,
+    "via17": "IIlIllllIlIIllIllIllllIl"
+  },
+  "llIIIIlIIlIlllllIlIIIlIl": {
+    "confidence": 0.97,
+    "guess": "ScenarioPacket",
+    "score17_name": 0.97,
+    "score18_17": 1.0,
+    "via17": "llIllIIIIlIlllIlIIIlllIl"
+  },
+  "llIlIllIIlIlIIIIIlllIIII": {
+    "confidence": 1.0,
+    "guess": "NetworkSender",
+    "score17_name": 1.0,
+    "score18_17": 1.0,
+    "via17": "lllIlIllIllIlIlIIlllIIlI"
+  },
+  "lllIlllIIIIIIllIIIlIIllI": {
+    "confidence": 0.167,
+    "guess": "EffectLayerState",
+    "score17_name": 0.333,
+    "score18_17": 0.5,
+    "via17": "lIIlIIIIlIlIllIllIIIIIIl"
+  },
+  "llllIlIIllIllIllllllIlII": {
+    "confidence": 0.75,
+    "guess": "BoolFlag",
+    "score17_name": 0.75,
+    "score18_17": 1.0,
+    "via17": "lIIIIIIIIlIllIlIIlllIIIl"
+  }
+}

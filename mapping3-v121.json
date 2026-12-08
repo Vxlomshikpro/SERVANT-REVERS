@@ -1,0 +1,662 @@
+{
+  "IIIIIllIllIIIlIIlIIIllIl": [
+    {
+      "jaccard": 0.523,
+      "name": "ModRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "ModListRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "HardwareRecord",
+      "score": 0.483,
+      "seq": 0.443
+    }
+  ],
+  "IIIIllIIllllllllIlIIIlIl": [
+    {
+      "jaccard": 0.626,
+      "name": "PackCrypto",
+      "score": 0.652,
+      "seq": 0.679
+    },
+    {
+      "jaccard": 0.332,
+      "name": "ConfigManager",
+      "score": 0.298,
+      "seq": 0.264
+    },
+    {
+      "jaccard": 0.315,
+      "name": "HWIDCollector",
+      "score": 0.292,
+      "seq": 0.269
+    }
+  ],
+  "IIIIlllI": [
+    {
+      "jaccard": 0.622,
+      "name": "HWIDCollector",
+      "score": 0.669,
+      "seq": 0.717
+    },
+    {
+      "jaccard": 0.303,
+      "name": "PackCrypto",
+      "score": 0.267,
+      "seq": 0.23
+    },
+    {
+      "jaccard": 0.253,
+      "name": "SecurityReceiver",
+      "score": 0.252,
+      "seq": 0.25
+    }
+  ],
+  "IIIlIIll": [
+    {
+      "jaccard": 0.6,
+      "name": "PayloadBuilder",
+      "score": 0.666,
+      "seq": 0.733
+    },
+    {
+      "jaccard": 0.36,
+      "name": "DistortionPassData",
+      "score": 0.282,
+      "seq": 0.204
+    },
+    {
+      "jaccard": 0.317,
+      "name": "SecurityReceiver",
+      "score": 0.272,
+      "seq": 0.226
+    }
+  ],
+  "IIIlIlll": [
+    {
+      "jaccard": 0.61,
+      "name": "SecurityReceiver",
+      "score": 0.666,
+      "seq": 0.723
+    },
+    {
+      "jaccard": 0.333,
+      "name": "PayloadBuilder",
+      "score": 0.277,
+      "seq": 0.221
+    },
+    {
+      "jaccard": 0.319,
+      "name": "DistortionPassData",
+      "score": 0.264,
+      "seq": 0.209
+    }
+  ],
+  "IIlIIlIIlIlIlIllllllIllI": [
+    {
+      "jaccard": 0.376,
+      "name": "DistortionRenderer",
+      "score": 0.492,
+      "seq": 0.607
+    },
+    {
+      "jaccard": 0.388,
+      "name": "DistortionPassData",
+      "score": 0.3,
+      "seq": 0.213
+    },
+    {
+      "jaccard": 0.369,
+      "name": "EffectLayerState",
+      "score": 0.28,
+      "seq": 0.191
+    }
+  ],
+  "IIllIIllllllIlIllllIllII": [
+    {
+      "jaccard": 0.556,
+      "name": "PermissionData",
+      "score": 0.358,
+      "seq": 0.159
+    },
+    {
+      "jaccard": 0.324,
+      "name": "ActionCodes",
+      "score": 0.236,
+      "seq": 0.147
+    },
+    {
+      "jaccard": 0.253,
+      "name": "ScenarioPacket",
+      "score": 0.226,
+      "seq": 0.2
+    }
+  ],
+  "IIllIllIIIIlIlllIIIIIllI": [
+    {
+      "jaccard": 0.593,
+      "name": "ModInventoryRecorder",
+      "score": 0.635,
+      "seq": 0.678
+    },
+    {
+      "jaccard": 0.293,
+      "name": "NetworkSender",
+      "score": 0.268,
+      "seq": 0.243
+    },
+    {
+      "jaccard": 0.302,
+      "name": "JniBridge",
+      "score": 0.263,
+      "seq": 0.223
+    }
+  ],
+  "IlIIIIIIIlIIIIlllIIIlIll": [
+    {
+      "jaccard": 0.57,
+      "name": "NetworkHandler",
+      "score": 0.643,
+      "seq": 0.716
+    },
+    {
+      "jaccard": 0.286,
+      "name": "PayloadBuilder",
+      "score": 0.271,
+      "seq": 0.256
+    },
+    {
+      "jaccard": 0.291,
+      "name": "PackCrypto",
+      "score": 0.235,
+      "seq": 0.178
+    }
+  ],
+  "IlIIIIlIIlllllllIllIIllI": [
+    {
+      "jaccard": 0.723,
+      "name": "JniBridge",
+      "score": 0.646,
+      "seq": 0.57
+    },
+    {
+      "jaccard": 0.336,
+      "name": "AuthFlag",
+      "score": 0.332,
+      "seq": 0.328
+    },
+    {
+      "jaccard": 0.331,
+      "name": "PermissionChecker",
+      "score": 0.282,
+      "seq": 0.232
+    }
+  ],
+  "IlIIlIlIlIlllIllIIlIIIll": [
+    {
+      "jaccard": 0.365,
+      "name": "DistortionPassData",
+      "score": 0.306,
+      "seq": 0.247
+    },
+    {
+      "jaccard": 0.363,
+      "name": "AuthFlag",
+      "score": 0.263,
+      "seq": 0.163
+    },
+    {
+      "jaccard": 0.32,
+      "name": "PermissionChecker",
+      "score": 0.262,
+      "seq": 0.204
+    }
+  ],
+  "IlIIllllllllIlllllIIIIll": [
+    {
+      "jaccard": 0.596,
+      "name": "PacketBuilder",
+      "score": 0.588,
+      "seq": 0.581
+    },
+    {
+      "jaccard": 0.28,
+      "name": "DistortionManagerV121",
+      "score": 0.223,
+      "seq": 0.165
+    },
+    {
+      "jaccard": 0.268,
+      "name": "IdentifierHelper",
+      "score": 0.199,
+      "seq": 0.13
+    }
+  ],
+  "IlIlIIlllllIIIlllllIIIIl": [
+    {
+      "jaccard": 0.513,
+      "name": "PayloadSerializer",
+      "score": 0.592,
+      "seq": 0.67
+    },
+    {
+      "jaccard": 0.408,
+      "name": "IdentifierHelper",
+      "score": 0.338,
+      "seq": 0.269
+    },
+    {
+      "jaccard": 0.392,
+      "name": "EffectLayerState",
+      "score": 0.298,
+      "seq": 0.203
+    }
+  ],
+  "IlIlIlIllllIIIIllllIIIIl": [
+    {
+      "jaccard": 0.558,
+      "name": "AuthFlag",
+      "score": 0.605,
+      "seq": 0.652
+    },
+    {
+      "jaccard": 0.398,
+      "name": "CameraShakeState",
+      "score": 0.352,
+      "seq": 0.306
+    },
+    {
+      "jaccard": 0.342,
+      "name": "JniBridge",
+      "score": 0.298,
+      "seq": 0.255
+    }
+  ],
+  "IlIllIIIIlllIlIIlIIIIlII": [
+    {
+      "jaccard": 0.495,
+      "name": "DistortionEffectStateV121",
+      "score": 0.524,
+      "seq": 0.552
+    },
+    {
+      "jaccard": 0.247,
+      "name": "DistortionManager",
+      "score": 0.193,
+      "seq": 0.139
+    },
+    {
+      "jaccard": 0.247,
+      "name": "DistortionManagerV121",
+      "score": 0.174,
+      "seq": 0.102
+    }
+  ],
+  "IlIllIlIIIIIIlIllIIIIIIl": [
+    {
+      "jaccard": 0.576,
+      "name": "AtmosphereConfig",
+      "score": 0.637,
+      "seq": 0.699
+    },
+    {
+      "jaccard": 0.365,
+      "name": "IdentifierHelper",
+      "score": 0.311,
+      "seq": 0.256
+    },
+    {
+      "jaccard": 0.323,
+      "name": "EffectLayerState",
+      "score": 0.271,
+      "seq": 0.219
+    }
+  ],
+  "IllIllIlIlIllIlIIlIllIIl": [
+    {
+      "jaccard": 0.351,
+      "name": "DistortionPassData",
+      "score": 0.373,
+      "seq": 0.395
+    },
+    {
+      "jaccard": 0.374,
+      "name": "AuthFlag",
+      "score": 0.345,
+      "seq": 0.315
+    },
+    {
+      "jaccard": 0.328,
+      "name": "PermissionChecker",
+      "score": 0.307,
+      "seq": 0.286
+    }
+  ],
+  "IlllIlIllIIlIIIIlllIlIII": [
+    {
+      "jaccard": 0.557,
+      "name": "DistortionRenderPass",
+      "score": 0.6,
+      "seq": 0.643
+    },
+    {
+      "jaccard": 0.388,
+      "name": "NetworkSender",
+      "score": 0.325,
+      "seq": 0.261
+    },
+    {
+      "jaccard": 0.322,
+      "name": "DistortionPassData",
+      "score": 0.273,
+      "seq": 0.225
+    }
+  ],
+  "lIIIIlIIIIIIlIIlIlIIlIII": [
+    {
+      "jaccard": 0.703,
+      "name": "PermissionChecker",
+      "score": 0.719,
+      "seq": 0.734
+    },
+    {
+      "jaccard": 0.323,
+      "name": "DistortionPassData",
+      "score": 0.333,
+      "seq": 0.344
+    },
+    {
+      "jaccard": 0.339,
+      "name": "AuthFlag",
+      "score": 0.312,
+      "seq": 0.286
+    }
+  ],
+  "lIIIllIlllIIllIlIIIlIllI": [
+    {
+      "jaccard": 0.683,
+      "name": "DistortionPassData",
+      "score": 0.713,
+      "seq": 0.743
+    },
+    {
+      "jaccard": 0.31,
+      "name": "AuthFlag",
+      "score": 0.324,
+      "seq": 0.338
+    },
+    {
+      "jaccard": 0.357,
+      "name": "NetworkSender",
+      "score": 0.319,
+      "seq": 0.282
+    }
+  ],
+  "lIIIlllllIlllIIIllIlIlll": [
+    {
+      "jaccard": 0.599,
+      "name": "ActionCodes",
+      "score": 0.362,
+      "seq": 0.126
+    },
+    {
+      "jaccard": 0.296,
+      "name": "HWIDCollector",
+      "score": 0.249,
+      "seq": 0.202
+    },
+    {
+      "jaccard": 0.312,
+      "name": "PermissionData",
+      "score": 0.222,
+      "seq": 0.131
+    }
+  ],
+  "lIIlIIIIllllIIIIIIIlIIIl": [
+    {
+      "jaccard": 0.561,
+      "name": "CameraShakeState",
+      "score": 0.585,
+      "seq": 0.61
+    },
+    {
+      "jaccard": 0.377,
+      "name": "AuthFlag",
+      "score": 0.314,
+      "seq": 0.25
+    },
+    {
+      "jaccard": 0.331,
+      "name": "EffectLayerState",
+      "score": 0.286,
+      "seq": 0.242
+    }
+  ],
+  "lIIlIIIlllIllIlIIIlIIIII": [
+    {
+      "jaccard": 0.523,
+      "name": "ModRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "ModListRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "HardwareRecord",
+      "score": 0.483,
+      "seq": 0.443
+    }
+  ],
+  "lIIllIlIIlIIIlIlIIIlIIIl": [
+    {
+      "jaccard": 0.663,
+      "name": "DistortionManager",
+      "score": 0.659,
+      "seq": 0.655
+    },
+    {
+      "jaccard": 0.31,
+      "name": "IdentifierHelper",
+      "score": 0.262,
+      "seq": 0.215
+    },
+    {
+      "jaccard": 0.297,
+      "name": "HWIDCollector",
+      "score": 0.243,
+      "seq": 0.189
+    }
+  ],
+  "lIlIIIIlIlIIlIIIIllIlllI": [
+    {
+      "jaccard": 0.545,
+      "name": "IdentifierHelper",
+      "score": 0.597,
+      "seq": 0.648
+    },
+    {
+      "jaccard": 0.377,
+      "name": "PayloadSerializer",
+      "score": 0.338,
+      "seq": 0.298
+    },
+    {
+      "jaccard": 0.392,
+      "name": "EffectLayerState",
+      "score": 0.333,
+      "seq": 0.274
+    }
+  ],
+  "lIlIIIIlllIIllllIIlIlIII": [
+    {
+      "jaccard": 0.629,
+      "name": "ConfigManager",
+      "score": 0.692,
+      "seq": 0.755
+    },
+    {
+      "jaccard": 0.41,
+      "name": "ScenarioPacket",
+      "score": 0.373,
+      "seq": 0.336
+    },
+    {
+      "jaccard": 0.328,
+      "name": "PackCrypto",
+      "score": 0.277,
+      "seq": 0.227
+    }
+  ],
+  "lIlIllIIIIllllllIIIIllIl": [
+    {
+      "jaccard": 0.541,
+      "name": "DistortionManagerV121",
+      "score": 0.563,
+      "seq": 0.585
+    },
+    {
+      "jaccard": 0.423,
+      "name": "IdentifierHelper",
+      "score": 0.295,
+      "seq": 0.168
+    },
+    {
+      "jaccard": 0.387,
+      "name": "AtmosphereConfig",
+      "score": 0.28,
+      "seq": 0.173
+    }
+  ],
+  "llIIIIIlIlIIIIIlllllIllI": [
+    {
+      "jaccard": 0.523,
+      "name": "ModRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "ModListRecord",
+      "score": 0.483,
+      "seq": 0.443
+    },
+    {
+      "jaccard": 0.523,
+      "name": "HardwareRecord",
+      "score": 0.483,
+      "seq": 0.443
+    }
+  ],
+  "llIIIIlIIlIlllllIlIIIlIl": [
+    {
+      "jaccard": 0.618,
+      "name": "ScenarioPacket",
+      "score": 0.693,
+      "seq": 0.768
+    },
+    {
+      "jaccard": 0.409,
+      "name": "ConfigManager",
+      "score": 0.367,
+      "seq": 0.324
+    },
+    {
+      "jaccard": 0.296,
+      "name": "PackCrypto",
+      "score": 0.246,
+      "seq": 0.197
+    }
+  ],
+  "llIlIIIllllIIlIIIllIllll": [
+    {
+      "jaccard": 0.639,
+      "name": "ModHashRecord",
+      "score": 0.768,
+      "seq": 0.897
+    },
+    {
+      "jaccard": 0.286,
+      "name": "ModRecord",
+      "score": 0.211,
+      "seq": 0.135
+    },
+    {
+      "jaccard": 0.286,
+      "name": "ModListRecord",
+      "score": 0.211,
+      "seq": 0.135
+    }
+  ],
+  "llIlIllIIlIlIIIIIlllIIII": [
+    {
+      "jaccard": 0.538,
+      "name": "NetworkSender",
+      "score": 0.527,
+      "seq": 0.515
+    },
+    {
+      "jaccard": 0.388,
+      "name": "DistortionRenderPass",
+      "score": 0.336,
+      "seq": 0.284
+    },
+    {
+      "jaccard": 0.363,
+      "name": "DistortionPassData",
+      "score": 0.313,
+      "seq": 0.264
+    }
+  ],
+  "lllIlllIIIIIIllIIIlIIllI": [
+    {
+      "jaccard": 0.478,
+      "name": "EffectLayerState",
+      "score": 0.514,
+      "seq": 0.55
+    },
+    {
+      "jaccard": 0.364,
+      "name": "IdentifierHelper",
+      "score": 0.296,
+      "seq": 0.229
+    },
+    {
+      "jaccard": 0.312,
+      "name": "CameraShakeState",
+      "score": 0.264,
+      "seq": 0.217
+    }
+  ],
+  "llllIlIIllIllIllllllIlII": [
+    {
+      "jaccard": 0.393,
+      "name": "BoolFlag",
+      "score": 0.402,
+      "seq": 0.41
+    },
+    {
+      "jaccard": 0.298,
+      "name": "HWIDCollector",
+      "score": 0.227,
+      "seq": 0.156
+    },
+    {
+      "jaccard": 0.312,
+      "name": "EffectLayerState",
+      "score": 0.222,
+      "seq": 0.132
+    }
+  ]
+}

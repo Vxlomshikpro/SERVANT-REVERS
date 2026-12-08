@@ -1,0 +1,6 @@
+index len 565569 body base 565608 file 34274049
+count 6724 head 00001a44002d6173
+parsed entries 6724 consumed 565569 of 565569
+first: ('assets/aj/items/blueprint/ggtb1test/body.json', 0, 173, 157) cbee937e8cf73b756476dc55
+last: ('pack_old.png', 33686285, 22156, 22140)
+extracted 6724 failed 0 bytes 33600857
